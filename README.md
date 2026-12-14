@@ -4,6 +4,16 @@ The new iteration of keyboard adapter.
 
 This one are compatible with the x6x x20x xx10 xx20 xx30 series keyboards. Maybe it compatible with the X40 T60 and other series, it depends on the Power and GND pins. You can use the xx10/20/30 keyboard LEDs. And it have a large number of additional GPIO PINS, what you can use them for whatever you want.
 
+All LEDs are working, but the VOL-MUTE and MIC-MUTE LEDs need to be configured on the host (PC). <br>See the firmware page for more details.
+
+<img width="540" src="https://github.com/user-attachments/assets/bfc4de68-c821-460d-8845-02e49b92aa02" />
+
+<img width="540" src="https://github.com/user-attachments/assets/a88093a1-8d4d-4fca-bf39-91856d0593d1" />
+
+<img width="540" src="https://github.com/user-attachments/assets/51d8bca7-7f8d-48f9-ba10-60f3cf53ab94" />
+
+<img width="540" src="https://github.com/user-attachments/assets/f816628d-a9cc-43b4-a009-06eb995f9dda" />
+
 
 - [Link to schematics;](https://github.com/bulat-chu/ThinkPad-Classic-Keyboard-USB-Adapter/blob/main/Schematics-And-PCB/Schematics.pdf)
 - [Link to the ZMK-firmware files;](https://github.com/bulat-chu/zmk-thinkpad-keyboard-rp2350b)
