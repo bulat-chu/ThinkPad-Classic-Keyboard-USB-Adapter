@@ -68,7 +68,7 @@ All LEDs are working, but the VOL-MUTE and MIC-MUTE LEDs need to be configured o
 
 
 **Known issues:**
-- In the first revision, one of the R10 pins was connected to +3.3V instead of GND. <br>Please keep this in mind when assembling the board. <br>This will be corrected in the next revision.
+- In the first revision, one of the R10 pins was connected to +3.3V instead of GND. <br>Please keep this in mind. <br>This will be corrected in the next revision.
 <img width="540" src="https://github.com/user-attachments/assets/74347a3a-f26c-4752-a5f3-f9001dd8184a" />
 
 - - -
