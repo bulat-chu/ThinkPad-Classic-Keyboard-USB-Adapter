@@ -17,44 +17,48 @@ This one are compatible with the x6x x20x xx10 xx20 xx30 series keyboards. Maybe
 | GPIO0     | TP4-DATA-3V3      | TrackPoint data                     |
 | GPIO1     | TP4-CLK-3V3       | TrackPoint clock                    |
 | GPIO2     | TP4-RESET-3V3     | TrackPoint reset                    |
-| GPIO3     | LED-VOL-MUTE      | via 100Ω resistor (R5)              |
-| GPIO4     | LED-CAPS-LOCK     | via 100Ω resistor (R8)              |
-| GPIO5     | LED-MIC-MUTE-RP   |                                     |
-| GPIO6     | PWRSWITCH         | Read the info below                 |
-| GPIO7     | SENSE7            |                                     |
-| GPIO8     | SENSE6            |                                     |
-| GPIO9     | SENSE1            |                                     |
-| GPIO10    | DRV13             |                                     |
-| GPIO11    | DRV15             |                                     |
-| GPIO12    | DRV12             |                                     |
-| GPIO13    | DRV14             |                                     |
-| GPIO14    | DRV11             |                                     |
-| GPIO15    | DRV0              |                                     |
-| GPIO16    | DRV9              |                                     |
-| GPIO17    | DRV1              |                                     |
-| GPIO18    | DRV10             |                                     |
-| GPIO19    | DRV2              |                                     |
-| GPIO20    | DRV7              |                                     |
-| GPIO21    | DRV3              |                                     |
-| GPIO22    | DRV6              |                                     |
-| GPIO23    | DRV8              |                                     |
-| GPIO24    | DRV5              |                                     |
-| GPIO25    | DRV4              |                                     |
-| GPIO26    | SENSE4            |                                     |
-| GPIO27    | SENSE2            |                                     |
-| GPIO28    | SENSE3            |                                     |
-| GPIO29    | SENSE0            |                                     |
-| GPIO30    | SENSE5            |                                     |
-| GPIO31    | HOTKEY            |                                     |
-| GPIO32    | Power LED         | Used as Power-LED in stock firmware (connect to the "pwr led" pin) |
+| GPIO3     | LED-VOL-MUTE      | Via a 100Ω resistor (R5)            |
+| GPIO4     | LED-CAPS-LOCK     | Via a 100Ω resistor (R8)            |
+| GPIO5     | LED-MIC-MUTE-RP   | See notes below                     |
+| GPIO6     | PWRSWITCH         | See notes below                     |
+| GPIO7     | SENSE7            | Row 7                               |
+| GPIO8     | SENSE6            | Row 6                               |
+| GPIO9     | SENSE1            | Row 1                               |
+| GPIO10    | DRV13             | Column 13                           |
+| GPIO11    | DRV15             | Column 15                           |
+| GPIO12    | DRV12             | Column 12                           |
+| GPIO13    | DRV14             | Column 14                           |
+| GPIO14    | DRV11             | Column 11                           |
+| GPIO15    | DRV0              | Column 0                            |
+| GPIO16    | DRV9              | Column 9                            |
+| GPIO17    | DRV1              | Column 1                            |
+| GPIO18    | DRV10             | Column 10                           |
+| GPIO19    | DRV2              | Column 2                            |
+| GPIO20    | DRV7              | Column 7                            |
+| GPIO21    | DRV3              | Column 3                            |
+| GPIO22    | DRV6              | Column 6                            |
+| GPIO23    | DRV8              | Column 8                            |
+| GPIO24    | DRV5              | Column 5                            |
+| GPIO25    | DRV4              | Column 4                            |
+| GPIO26    | SENSE4            | Row 4                               |
+| GPIO27    | SENSE2            | Row 2                               |
+| GPIO28    | SENSE3            | Row 3                               |
+| GPIO29    | SENSE0            | Row 0                               |
+| GPIO30    | SENSE5            | Row 5                               |
+| GPIO31    | HOTKEY            | Fn key                              |
+| GPIO32    | Power LED         | Used as the Power LED in the stock firmware. You can onnect to the "pwr led" pin. |
 | GPIO33–47 | Free GPIOs        | Available for user applications     |
 
+- **GPIO6:**  For the X60/X200 series, Pin 36 is used as GND for the HOTKEY (Fn) signal. (Solder R18 and desolder R19.)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For the X220 series, Pin 36 is used for the LED-MIC-MUTE signal. (Desolder R18 and solder R19.)
+ 
+- **GPIO6:** Low - active. High - inactive. <br>Solder R25 if you using keyboard standalone and want working POWER key (works only for shutting down beacause of USB protocol). <br>If you want external POWER key processing (in laptops) connect laptop wires to the "pwr sw" and don't solder R25.       
 
-- **GPIO6:** Low - active. High - inactive. Solder R25 if you using keyboard standalone and want working POWER key (works only for shutting down beacause of USB protocol). If you want external POWER key processing (in laptops) connect laptop wires to the "pwr sw" and don't solder R25.       
 
 
-Known issues:
-- In the first iteration one pin of the R10 was +3V3 instead of GND. Just be careful. On the new iteration it will be right (GND).
+
+**Known issues:**
+- In the first revision, one of the R10 pins was connected to +3.3V instead of GND. <br>Please keep this in mind when assembling the board. <br>This will be corrected in the next revision.
 <img width="1129" height="744" alt="image_2026-12-14_15-32-19" src="https://github.com/user-attachments/assets/74347a3a-f26c-4752-a5f3-f9001dd8184a" />
 
 - - -
